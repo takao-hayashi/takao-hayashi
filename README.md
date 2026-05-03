@@ -14,7 +14,7 @@ A next-generation, lightweight GraphRAG framework that is **10x faster** than tr
 - **Tools:** Ollama, Spacy, Polars, NetworkX
 
 ## 📫 How to reach me
-- X:Comming Soon!
+-Comming Soon!
 
 <!--
 **takao-hayashi/takao-hayashi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
